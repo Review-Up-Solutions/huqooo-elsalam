@@ -147,7 +147,7 @@ export default function SiteShell({ children, whatsappUrl, locale = "ar", switch
       <div className="container footer-bottom">
         <span>© {new Date().getFullYear()} {t.brandName}. {t.rights}</span>
         <span>{t.tagline}</span>
-        <span className="footer-credit">{t.developedBy} <a href="https://www.reviewup.store" target="_blank" rel="noopener noreferrer">Review Up</a></span>
+        <span className="footer-credit">{t.developedBy} <a href="https://www.reviewup.sa" target="_blank" rel="noopener noreferrer">Review Up</a></span>
       </div>
     </footer>
 
